@@ -1,6 +1,6 @@
 # 🏂 Nicholas Klos
 
-**`Palantir Forward Deployed Data Engineer`**
+**`Palantir Engineer`**
 
 Hello and welcome to my GitHub profile, I am a 24-year-old FDE passionate about AI and Data.
 
