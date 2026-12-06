@@ -13,7 +13,7 @@ Before this I was an ML research assistant at UCF's Florida Solar Energy Center 
 
 Most of my client work runs in private enterprise environments. Anonymized examples:
 
-- **Leadership copilots.** Foundry AI agents combine RAG, ontology-aware reasoning, and risk classification to brief executives. They cut meeting prep time by about 80%.
+- **Leadership copilots.** Foundry AI agents combine RAG, ontology-aware reasoning, and risk classification to brief executives.
 - **CRM and revenue data.** I built PySpark pipelines over CRM and engagement data that feed Sales and Finance, which cut downstream data errors by about 50%.
 - **Board reporting.** I codified 15 operating metrics into a live KPI app that a PE-backed leadership team runs on.
 - **Research at UCF.** I built an AWS pipeline that ingests about 500 GB/week of solar sensor data. My Temporal Fusion Transformer forecasts improved accuracy by about 25%.
@@ -22,4 +22,4 @@ Most of my client work runs in private enterprise environments. Anonymized examp
 
 **Stack:** Python · PySpark · SQL · TypeScript/React · Palantir Foundry (Pipeline Builder, Ontology, AIP, OSDK) · AWS · Docker · MCP
 
-[Portfolio](https://nk-portfolio-beta.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/nicholas-klos-16438422b/) · [Email](mailto:nicholask39@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/nicholas-klos-16438422b/) · [Email](mailto:nicholask39@gmail.com)
