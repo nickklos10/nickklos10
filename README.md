@@ -12,8 +12,9 @@
 Most of my client work runs in private enterprise environments. Anonymized examples:
 
 - **AI agents for leadership.** Foundry agents summarize initiatives, flag churn signals, and prepare executive briefings. They combine RAG, ontology-aware reasoning, and risk classification.
+- **Sales targeting and market modeling.** I built AI enrichment pipelines that fill in account and market data. They feed a market model that sales and marketing use to decide which accounts to target and how to reach them.
 - **Churn scoring.** I built PyTorch churn-prediction models and registered them in the Model Catalog. The scores are wired into the Ontology, so the apps account teams use act on them.
-- **LLM evaluation.** I build eval systems with human-reviewed reference data, model comparisons, and quality gates that a model has to pass before it reaches production.
+- **Agent and enrichment evals.** I built the evaluation suites for our go-to-market agents and for the content-enrichment agents that tag and apply content across content libraries. They use human-reviewed reference data, model comparisons, and quality gates. Content gets published faster and tagged more accurately, and nothing reaches production without passing them.
 - **AI applications and pipelines.** I build OSDK and React apps on governed ontology data, plus pipelines that use LLM enrichment and semantic search over CRM and engagement data. They cut runtimes by 30% and downstream data errors by 50%.
 
 ### Research
