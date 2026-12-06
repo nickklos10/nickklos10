@@ -4,7 +4,7 @@
 
 Before this I was an ML research assistant at UCF's Florida Solar Energy Center and contributed to projects with the UCF Institute of Artificial Intelligence.
 
-### Open source
+### Currently working on - Open source
 
 - **[QueryPilot](https://github.com/nickklos10/QueryPilot)**: safe, measurable SQL for AI agents. It gives agents read-only, policy-checked SQL tools over MCP, OpenAI, and Anthropic. An execution-truth eval harness backs it, and a CI gate runs real models against Postgres and Trino on every change. `pip install querypilot`
 - **[Strategy Lab](https://github.com/nickklos10/strategy-lab)**: backtests, walk-forward validates, and paper trades stock and crypto strategies. It applies Romano–Wolf multiple-testing correction and exposes an MCP interface for coding agents.
