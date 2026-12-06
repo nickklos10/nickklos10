@@ -2,8 +2,6 @@
 
 **Forward Deployed Engineer · Applied AI.** I embed with operating teams and ship AI agents, evals, and data products that hold up in production, mostly on Palantir Foundry, Python, and TypeScript.
 
-Before this I was an ML research assistant at UCF's Florida Solar Energy Center and contributed to projects with the UCF Institute of Artificial Intelligence.
-
 ### Currently working on - Open source
 
 - **[QueryPilot](https://github.com/nickklos10/QueryPilot)**: safe, measurable SQL for AI agents. It gives agents read-only, policy-checked SQL tools over MCP, OpenAI, and Anthropic. An execution-truth eval harness backs it, and a CI gate runs real models against Postgres and Trino on every change. `pip install querypilot`
@@ -13,10 +11,14 @@ Before this I was an ML research assistant at UCF's Florida Solar Energy Center 
 
 Most of my client work runs in private enterprise environments. Anonymized examples:
 
-- **Leadership copilots.** Foundry AI agents combine RAG, ontology-aware reasoning, and risk classification to brief executives.
-- **CRM and revenue data.** I built PySpark pipelines over CRM and engagement data that feed Sales and Finance, which cut downstream data errors by about 50%.
-- **Board reporting.** I codified 15 operating metrics into a live KPI app that a PE-backed leadership team runs on.
-- **Research at UCF.** I built an AWS pipeline that ingests about 500 GB/week of solar sensor data. My Temporal Fusion Transformer forecasts improved accuracy by about 25%.
+- **AI agents for leadership.** Foundry agents summarize initiatives, flag churn signals, and prepare executive briefings. They combine RAG, ontology-aware reasoning, and risk classification.
+- **Churn scoring.** I built PyTorch churn-prediction models and registered them in the Model Catalog. The scores are wired into the Ontology, so the apps account teams use act on them.
+- **LLM evaluation.** I build eval systems with human-reviewed reference data, model comparisons, and quality gates that a model has to pass before it reaches production.
+- **AI applications and pipelines.** I build OSDK and React apps on governed ontology data, plus pipelines that use LLM enrichment and semantic search over CRM and engagement data. They cut runtimes by 30% and downstream data errors by 50%.
+
+### Research
+
+**ML Research Assistant, UCF Florida Solar Energy Center (2022–23).** I studied how solar PV systems hold up in hurricanes and extreme weather. I compared machine learning methods for forecasting panel performance and reliability from about 1.5M field measurements across temperature, humidity, dust, and partial shading. I built the AWS pipeline that ingested about 500 GB/week of sensor data. Feature engineering plus a Temporal Fusion Transformer improved forecast accuracy by about 25% over the prior baseline. I also contributed to projects with the UCF Institute of Artificial Intelligence.
 
 **Now (Dec 2026):** adding Databricks support and cross-agent hooks to QueryPilot.
 
