@@ -1,44 +1,26 @@
-# Hi, I'm Nicholas Klos 🏂
+# Nicholas Klos
 
-### Forward Deployed Engineer | Palantir Foundry | Applied AI & Data Products
+**Forward Deployed Engineer · Applied AI.** I embed with operating teams and ship AI agents, evals, and data products that hold up in production, mostly on Palantir Foundry, Python, and TypeScript.
 
-I build production data products in Palantir Foundry, from governed pipelines and ontology-backed applications to AI evaluation workflows and executive decision tools.
+Before this I was an ML research assistant at UCF's Florida Solar Energy Center and contributed to projects with the UCF Institute of Artificial Intelligence.
 
-My work sits between engineering and the business. I turn operational problems into systems that people can use, verify, and maintain.
+### Open source
 
-## What I'm working on
+- **[QueryPilot](https://github.com/nickklos10/QueryPilot)**: safe, measurable SQL for AI agents. It gives agents read-only, policy-checked SQL tools over MCP, OpenAI, and Anthropic. An execution-truth eval harness backs it, and a CI gate runs real models against Postgres and Trino on every change. `pip install querypilot`
+- **[Strategy Lab](https://github.com/nickklos10/strategy-lab)**: backtests, walk-forward validates, and paper trades stock and crypto strategies. It applies Romano–Wolf multiple-testing correction and exposes an MCP interface for coding agents.
+- **[Concrete Crack Detector](https://github.com/nickklos10/Concrete-Crack-Detector-CV)**: a PyTorch CNN behind FastAPI and Next.js, on AWS S3 and Vercel. [Live demo](https://concrete-crack-detector-cv.vercel.app)
 
-- Building end-to-end Foundry applications across data ingestion, transformations, ontology, and user-facing workflows
-- Designing LLM evaluation systems with human-reviewed reference data, model comparisons, and production quality gates
-- Connecting CRM, financial, and operational data into reliable decision tools
-- Developing OSDK and React applications on top of governed enterprise data
-- Improving data lineage, schema quality, and deployment safety in live environments
+### In the field
 
-Most of my recent work is in private enterprise environments, so the code is not public. I use this profile to share the projects, patterns, and tools I can make available.
+Most of my client work runs in private enterprise environments. Anonymized examples:
 
-## Core stack
+- **Leadership copilots.** Foundry AI agents combine RAG, ontology-aware reasoning, and risk classification to brief executives. They cut meeting prep time by about 80%.
+- **CRM and revenue data.** I built PySpark pipelines over CRM and engagement data that feed Sales and Finance, which cut downstream data errors by about 50%.
+- **Board reporting.** I codified 15 operating metrics into a live KPI app that a PE-backed leadership team runs on.
+- **Research at UCF.** I built an AWS pipeline that ingests about 500 GB/week of solar sensor data. My Temporal Fusion Transformer forecasts improved accuracy by about 25%.
 
-![Palantir Foundry](https://img.shields.io/badge/Palantir_Foundry-101113?style=flat-square&logo=palantir&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+**Now (Dec 2026):** adding Databricks support and cross-agent hooks to QueryPilot.
 
-**Foundry:** Pipeline Builder, Code Repositories, Ontology, Workshop, OSDK  
-**Data:** Python, PySpark, SQL, Kafka, Pandas  
-**Applications:** TypeScript, React, APIs  
-**Applied AI:** LLM evaluation, model comparison, structured outputs, agent workflows
+**Stack:** Python · PySpark · SQL · TypeScript/React · Palantir Foundry (Pipeline Builder, Ontology, AIP, OSDK) · AWS · Docker · MCP
 
-## Selected public project
-
-### [Real-Time Voting Data Pipeline](https://github.com/nickklos10/VotingDataEng)
-
-A streaming data engineering project built with Spark and Kafka.
-
-## Connect
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=vercel&logoColor=white)](https://nk-portfolio-beta.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicholas-klos-16438422b/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:nicholask39@gmail.com)
+[Portfolio](https://nk-portfolio-beta.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/nicholas-klos-16438422b/) · [Email](mailto:nicholask39@gmail.com)
