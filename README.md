@@ -2,6 +2,8 @@
 
 **Forward Deployed Engineer · Applied AI.** I embed with operating teams and ship AI agents, evals, and data products that hold up in production, mostly on Palantir Foundry, Python, and TypeScript.
 
+I started as a data engineer, as an intern on PwC's AI Operations team building pipelines in Foundry. In Foundry everyone starts as a data engineer, because every ontology, app, and model sits on the pipelines underneath it. That's where I fell for the work and saw how much good data makes possible. It's still the foundation of everything I build with AI.
+
 ### Currently working on - Open source
 
 - **[QueryPilot](https://github.com/nickklos10/QueryPilot)**: safe, measurable SQL for AI agents. It gives agents read-only, policy-checked SQL tools over MCP, OpenAI, and Anthropic. An execution-truth eval harness backs it, and a CI gate runs real models against Postgres and Trino on every change. `pip install querypilot`
